@@ -1,0 +1,18 @@
+                             EIGHT-APPLICANT PREMIUM OUTPUT                             
+Name        Age     BMI Category        Loading        Premium Status      
+----------------------------------------------------------------------------------------
+Anita        25   20.20 Normal             0.0% Rs.   4750.00 Eligible    
+Bharat       34   27.72 Overweight        30.0% Rs.  12750.00 Eligible    
+Chitra       42   17.01 Underweight        5.0% Rs.   7350.00 Eligible    
+Deepak       51   33.91 Obese             25.0% Rs.  15000.00 Eligible    
+Esha         29   27.34 Overweight        30.0% Rs.   9425.00 Eligible    
+Farah        63   20.76 Normal             0.0% Rs.  15200.00 Eligible    
+Gopal        70   28.73 Overweight        30.0% Rs.  24000.00 Eligible    
+Hari         72    0.00 Invalid            0.0% Rs.      0.00 Ineligible  
+
+Batch validation mode:
+Batch stopped: Hari is ineligible (age 72, term 10).
+
+Type conversion examples:
+Text input handled: int('forty') raises ValueError, so the program continues.
+Empty input handled: int('') raises ValueError, so the program continues.

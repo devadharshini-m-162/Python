@@ -1,0 +1,27 @@
+
+           12-MONTH CONSUMPTION STATEMENT           
+Month         Units        Bill Amount
+----------------------------------------
+1             95.00             213.15
+2            101.00             222.95
+3            145.00             330.75
+4            200.00             465.50
+5            201.00             469.42
+6            250.00             661.50
+7            310.00             896.70
+8            400.00            1249.50
+9            401.00            1255.38
+10           380.00            1171.10
+11           180.00             416.50
+12            90.00             205.80
+
+Enter readings to calculate individual bills. Type 'q' to quit.
+Enter electricity reading in units: Invalid reading: please enter a number or 'q'.
+Enter electricity reading in units: Invalid reading: units cannot be negative.
+Enter electricity reading in units: Category      : Domestic        Units:   101.00
+Energy charge : Rs.     152.50
+Fixed charge  : Rs.      75.00
+Surcharge     : Rs.       0.00
+Online rebate : Rs.       4.55
+Final bill    : Rs.     222.95
+Enter electricity reading in units: Billing program closed.
