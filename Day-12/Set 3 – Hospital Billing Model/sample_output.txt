@@ -1,0 +1,19 @@
+                                HOSPITAL BILL SUMMARY                                 
+Visit ID   Patient ID   Patient      Type         Doctor                     Bill
+--------------------------------------------------------------------------------------
+V001       P1001        Anita        Outpatient   Dr. Meera      Rs.   2000.00
+V002       P1002        Bala         Inpatient    Dr. Arjun      Rs.  13500.00
+V003       P1003        Charan       Emergency    Dr. Sana       Rs.   4000.00
+V004       P1004        Divya        Outpatient   Dr. Meera      Rs.   1400.00
+V005       P1005        Esha         Inpatient    Dr. Meera      Rs.  11000.00
+V006       P1006        Farhan       Emergency    Dr. Sana       Rs.   5700.00
+--------------------------------------------------------------------------------------
+                                                        Total billing Rs.  37600.00
+
+                            DEPARTMENT-WISE MONTHLY TOTALS                            
+Department               Jan           Feb           Mar           Apr       Row Total
+--------------------------------------------------------------------------------------
+Cardiology         125000.00     132000.00     128000.00     140000.00       525000.00
+Orthopedics         98000.00     105000.00     110000.00     115000.00       428000.00
+Emergency           76000.00      82000.00      90000.00      95000.00       343000.00
+Column total       299000.00     319000.00     328000.00     350000.00      1296000.00

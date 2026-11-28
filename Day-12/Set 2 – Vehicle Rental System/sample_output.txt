@@ -1,0 +1,11 @@
+                              CURRENT RENTALS                               
+Rental   Customer     Vehicle  Registration Days  Late         Amount
+----------------------------------------------------------------------------
+101      Anita        Car      TN01AB1234      3     0 Rs.   6000.00
+102      Bala         Bike     TN02CD5678      2     1 Rs.   1100.00
+103      Charan       Van      TN03EF9012      5     0 Rs.  17500.00
+104      Divya        Car      TN04GH3456      1     2 Rs.   2800.00
+105      Esha         Bike     TN05IJ7890      4     0 Rs.   2000.00
+106      Farhan       Van      TN06KL2468      2     1 Rs.   7700.00
+----------------------------------------------------------------------------
+                                              Total revenue Rs.  37100.00
