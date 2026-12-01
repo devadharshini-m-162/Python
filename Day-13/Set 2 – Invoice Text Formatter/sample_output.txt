@@ -1,0 +1,33 @@
+
+                                  INVOICE                                   
+Invoice number : INV-2026-001
+Customer       : Aster Enterprises
+----------------------------------------------------------------------------
+Code       Description              Quantity     Unit Price       Line Total
+----------------------------------------------------------------------------
+ITEM-0001  Office supply item 1            2 ₹      126.50 ₹        253.00
+ITEM-0002  Office supply item 2            3 ₹      127.50 ₹        382.50
+ITEM-0003  Office supply item 3            4 ₹      128.50 ₹        514.00
+ITEM-0004  Office supply item 4            5 ₹      129.50 ₹        647.50
+ITEM-0005  Office supply item 5            1 ₹      130.50 ₹        130.50
+----------------------------------------------------------------------------
+                                                   Subtotal ₹  1,878,000.00
+                                                  Tax (18%) ₹    338,040.00
+                                                      Total ₹  2,216,040.00
+
+                   STRING-BUILDING TIMING FOR 1,000 LINES                   
+Method                Time (ms)       Characters
+------------------------------------------------
++=                        2.335           75,000
+''.join()                 2.827           75,000
+io.StringIO               7.749           75,000
+
+                                STR AND REPR                                
+str(invoice): Invoice INV-2026-001 for Aster Enterprises: ₹2,216,040.00
+repr(invoice): Invoice(invoice_number='INV-2026-001', customer_name='Aster Enterprises', line_count=1000)
+str(first line): Office supply item 1 x 2 = ₹253.00
+repr(first line): InvoiceLine(item_code='ITEM-0001', quantity=2, unit_price=126.5)
+
+                             PROTOCOL PRINTABLE                             
+Invoice INV-2026-001 for Aster Enterprises: ₹2,216,040.00
+Delivery note DN-1001 for Chennai Warehouse

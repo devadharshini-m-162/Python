@@ -1,0 +1,24 @@
+                       ATTENDANCE LINE VALIDATION                       
+Valid line: L101 for Asha
+Valid line: L102 for Bala
+Valid line: L103 for Charan
+Malformed line: '101|Divya|2024-03-01|P' - invalid learner ID.
+Malformed line: 'L104|Esha|2024-03-01|X' - invalid name, date, or status.
+Malformed line: 'L105|Farhan|2024-03-01' - expected four fields.
+
+                        BATCH ATTENDANCE REPORT                         
+Learner ID  Name                 Present   Total      Attendance
+----------------------------------------------------------------
+L101        Asha                       1       1         100.00%
+L102        Bala                       0       1           0.00%
+L103        Charan                     1       1         100.00%
+
+                      DICTIONARY KEY DEMONSTRATION                      
+Classmethod learner: L101 - Asha
+Different name, same ID finds the same key: 1 present day(s)
+PY101 - Python Fundamentals -> Morning Batch
+SQL201 - SQL Essentials -> Evening Batch
+
+Frozen record change blocked: FrozenInstanceError
+Learner ID valid: True
+Learner ID invalid: False

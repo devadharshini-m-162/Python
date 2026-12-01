@@ -1,0 +1,34 @@
+                          DUPLICATE REMOVAL                           
+Records received: 4
+Unique customers: 3
+Anita Rao <anita.rao@example.com>
+Bala Kumar <bala.kumar@example.com>
+Charan Das <charan.das@example.com>
+
+                           STRING CLEANING                            
+Original name: '  ANITA   RAO  '
+After strip: 'ANITA   RAO'
+After case-normalise: 'anita   rao'
+Split name: ['ANITA', 'RAO']
+Masked phone: ******3210
+Original string id: 140332003651696
+New string id after upper(): 140331998470576
+Strings are immutable: 'customer' stayed unchanged.
+Interned literal ids: 140332003586336 and 140332003586336
+
+                       VALUE OBJECT COMPARISON                        
+Customer mutable: Farhan
+Customer after change: Farhan Ali
+Frozen dataclass: FrozenCustomer(full_name='Divya', email='divya@example.com', phone='9000000000')
+NamedTuple default index access: Esha
+Approximate Customer size: 48 bytes
+Approximate frozen dataclass size: 48 bytes
+Approximate NamedTuple size: 72 bytes
+Frozen dataclass change blocked: FrozenInstanceError
+NamedTuple change blocked: AttributeError
+
+                          PROTOCOL NOTIFIERS                          
+Email sent: Customer import completed
+SMS sent: Customer import completed
+Valid email check: True
+Invalid email check: False
