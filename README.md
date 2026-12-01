@@ -1,52 +1,61 @@
 # Python Assignments
 
-A collection of hands-on Python programming assignments covering fundamental programming concepts, problem-solving techniques, and practical implementations. This repository contains Python scripts and activity solutions organized by training day.
+Hands-on Python assignments completed during training. Each day is organised into three independent sets with runnable source code, sample output, and short supporting notes where required.
+
+## Topics Covered
+
+- Conditional logic, loops, functions, type hints, and formatted output
+- Object-oriented programming: inheritance, abstraction, composition, enums, and polymorphism
+- Data classes, named tuples, protocols, dunder methods, and `Final`
+- String processing, text-report generation, validation, and de-duplication
 
 ## Repository Structure
 
 ```text
 Python/
-│
 ├── Day-11/
-│
+│   ├── Set 1 – Loan Eligibility Engine/
+│   ├── Set 2 – Utility Billing Calculator/
+│   └── Set 3 – Insurance Premium Bands/
 ├── Day-12/
-│
-└── README.md
+│   ├── Set 1 – Insurance Policy Hierarchy/
+│   ├── Set 2 – Vehicle Rental System/
+│   └── Set 3 – Hospital Billing Model/
+└── Day-13/
+    ├── Set 1 – Customer Master De-duplication/
+    ├── Set 2 – Invoice Text Formatter/
+    └── Set 3 – Attendance Report Generator/
 ```
 
 ## Assignment Overview
 
-### Day 11 – Python Programming Activities
+### Day 11 — Core Python Logic
 
-Contains Python programming activities and assignment solutions completed on Day 11.
+- Loan eligibility evaluation with validation, rules, and decision reporting
+- Electricity-billing calculator with slabs, payment rules, and monthly statements
+- Insurance premium calculation using age, BMI, smoking status, and policy term
 
-Refer to the individual Day-11 files for the specific tasks and implementations.
+### Day 12 — Object-Oriented Programming
 
-## File Formats
+- Insurance policy hierarchy using abstract classes, enums, and runtime polymorphism
+- Vehicle rental system using inheritance, encapsulation, and composition
+- Hospital billing model using visit subclasses and composed patient/doctor objects
 
-The repository uses the following file formats:
+### Day 13 — Python Data and Text Handling
 
-| Extension | Description |
-|:---:|---|
-| `.py` | Python scripts and assignment solutions |
-| `.md` | Documentation |
+- Customer de-duplication with normalised emails, equality, and hashing
+- Invoice text formatting with string-building performance comparison
+- Attendance parsing, immutable records, dictionary keys, and formatted reports
 
-## Running the Assignments
+## Run an Assignment
 
-### Python
-
-1. Install Python on your system.
-2. Clone or download this repository.
-3. Navigate to the required day's assignment folder.
-4. Open the required `.py` file.
-5. Execute the Python script using a Python interpreter.
-
-To run a Python file from the terminal:
+Requirements: Python 3.10 or later. No external packages are required.
 
 ```bash
-python filename.py
+git clone https://github.com/devadharshini-m-162/Python.git
+cd Python
+cd "Day-13/Set 2 – Invoice Text Formatter"
+python3 main.py
 ```
 
-## About
-
-This repository contains my Python programming assignments and hands-on activities completed as part of my learning process. New assignments will be added and organized by training day.
+Each set contains a `main.py` entry point. Most sets also include `sample_output.txt` and one or more Markdown notes explaining the concept used.
