@@ -1,0 +1,48 @@
+                         INVENTORY BY SKU                         
+SKU      Name               Category      Stock   Reorder
+------------------------------------------------------------
+SKU-101  Notebook           Stationery       45        20
+SKU-102  Pen Set            Stationery       22        15
+SKU-103  Desk Lamp          Electronics       5        10
+SKU-104  USB Cable          Electronics      25        12
+SKU-106  Coffee Mug         Home              6         8
+
+                         LOW-STOCK ALERTS                         
+SKU-103: Desk Lamp has 5 unit(s), reorder level 10
+SKU-106: Coffee Mug has 6 unit(s), reorder level 8
+
+         TUPLE-KEY SORT: CATEGORY, STOCK DESCENDING, NAME         
+SKU-104  USB Cable          Electronics      25        12
+SKU-103  Desk Lamp          Electronics       5        10
+SKU-106  Coffee Mug         Home              6         8
+SKU-101  Notebook           Stationery       45        20
+SKU-102  Pen Set            Stationery       22        15
+
+                TOTAL_ORDERING SORT: NAME THEN SKU                
+SKU-106: Coffee Mug
+SKU-103: Desk Lamp
+SKU-101: Notebook
+SKU-102: Pen Set
+SKU-104: USB Cable
+
+                RECENT ACTIVITY: LAST 10 MOVEMENTS                
+Added SKU-102: Pen Set
+Added SKU-103: Desk Lamp
+Added SKU-104: USB Cable
+Added SKU-105: Water Bottle
+Added SKU-106: Coffee Mug
+Updated SKU-102: +10, stock is 22
+Updated SKU-103: -3, stock is 5
+Updated SKU-104: -5, stock is 25
+Removed SKU-105: Water Bottle
+Update failed: SKU-999 was not found
+
+                        GENERIC REPOSITORY                        
+Product repository lookup: Product(sku='SKU-103', name='Desk Lamp', category='Electronics', quantity=5, reorder_level=10)
+Supplier repository lookup: Supplier(supplier_id='SUP-02', name='Prime Traders', city='Bengaluru')
+
+                  INTEGER CACHING AND COMPARISON                  
+100 == 100: True
+100 is 100: True
+1000 == 1000: True
+1000 is 1000: False

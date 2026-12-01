@@ -1,0 +1,66 @@
+                    ORIGINAL REGISTRATIONS                    
+ID    Name       Course    Score Level    Time 
+----------------------------------------------------
+L101  Asha       PY201      88.0 Regular  09:00
+L102  Bala       PY201      91.0 Senior   09:05
+L103  Charan     SQL201     85.0 Regular  09:10
+L104  Divya      PY201      96.0 Senior   09:15
+L105  Esha       SQL201     89.0 Regular  09:20
+L106  Farhan     SQL201     77.0 Senior   09:25
+L107  Gita       PY201      84.0 Regular  09:30
+L102  Bala       PY201      91.0 Senior   09:35
+L108  Hari       SQL201     93.0 Senior   09:40
+L109  Indu       PY201      90.0 Regular  09:45
+L103  Charan     SQL201     85.0 Regular  09:50
+L110  Jai        SQL201     81.0 Regular  09:55
+
+Duplicate registrations removed: 2
+Prerequisites: ['DB101', 'PY101']
+L101 eligible: True
+L102 eligible: True
+L103 eligible: True
+L104 eligible: True
+L105 eligible: False
+L106 eligible: True
+L107 eligible: True
+L108 eligible: True
+L109 eligible: True
+L110 eligible: True
+
+                   WAITLIST PROMOTION ORDER                   
+ 1. L102  Bala       PY201      91.0 Senior   09:05
+ 2. L104  Divya      PY201      96.0 Senior   09:15
+ 3. L106  Farhan     SQL201     77.0 Senior   09:25
+ 4. L108  Hari       SQL201     93.0 Senior   09:40
+ 5. L101  Asha       PY201      88.0 Regular  09:00
+ 6. L103  Charan     SQL201     85.0 Regular  09:10
+ 7. L107  Gita       PY201      84.0 Regular  09:30
+ 8. L109  Indu       PY201      90.0 Regular  09:45
+ 9. L110  Jai        SQL201     81.0 Regular  09:55
+
+                  FINAL ROSTER: KEY FUNCTION                  
+PY201      96.0 Divya      L104
+PY201      91.0 Bala       L102
+PY201      90.0 Indu       L109
+PY201      88.0 Asha       L101
+PY201      84.0 Gita       L107
+SQL201     93.0 Hari       L108
+SQL201     85.0 Charan     L103
+SQL201     81.0 Jai        L110
+SQL201     77.0 Farhan     L106
+
+                 FINAL ROSTER: TOTAL_ORDERING                 
+PY201      96.0 Divya      L104
+PY201      91.0 Bala       L102
+PY201      90.0 Indu       L109
+PY201      88.0 Asha       L101
+PY201      84.0 Gita       L107
+SQL201     93.0 Hari       L108
+SQL201     85.0 Charan     L103
+SQL201     81.0 Jai        L110
+SQL201     77.0 Farhan     L106
+
+              GENERATOR BATCHES: 3 LEARNERS EACH              
+Batch 1: Divya, Bala, Indu
+Batch 2: Asha, Gita, Hari
+Batch 3: Charan, Jai, Farhan

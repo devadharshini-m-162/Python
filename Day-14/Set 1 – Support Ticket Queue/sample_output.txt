@@ -1,0 +1,158 @@
+                                          ORIGINAL TICKETS: 30 RECORDS                                          
+#001 | P3 | 2026-12-01 09:00 | Asha    | Access     | Open     | Cannot reset password
+#002 | P2 | 2026-12-01 09:05 | Bala    | Hardware   | Open     | Printer not responding
+#003 | P4 | 2026-12-01 09:10 | Charan  | Network    | Open     | VPN connection failed
+#004 | P1 | 2026-12-01 09:15 | Divya   | Account    | Resolved | Update billing address
+#005 | P3 | 2026-12-01 09:20 | Esha    | Email      | Open     | Email delivery delayed
+#006 | P2 | 2026-12-01 09:25 | Farhan  | Hardware   | Resolved | Laptop battery issue
+#007 | P3 | 2026-12-01 09:30 | Gita    | Access     | Open     | Cannot reset password
+#008 | P4 | 2026-12-01 09:35 | Hari    | Network    | Open     | VPN connection failed
+#009 | P1 | 2026-12-01 09:40 | Indu    | Software   | Open     | Software installation request
+#010 | P5 | 2026-12-01 09:45 | Jai     | Database   | Open     | Database report error
+#011 | P3 | 2026-12-01 09:50 | Asha    | Access     | Open     | Cannot reset password
+#012 | P2 | 2026-12-01 09:55 | Bala    | Hardware   | Resolved | Printer not responding
+#013 | P1 | 2026-12-01 10:00 | Charan  | Hardware   | Open     | New monitor request
+#014 | P3 | 2026-12-01 10:05 | Divya   | Email      | Open     | Email delivery delayed
+#015 | P4 | 2026-12-01 10:10 | Esha    | Access     | Open     | Account locked
+#016 | P4 | 2026-12-01 10:15 | Farhan  | Network    | Resolved | VPN connection failed
+#017 | P5 | 2026-12-01 10:20 | Gita    | Database   | Open     | Database report error
+#018 | P1 | 2026-12-01 10:25 | Hari    | Software   | Open     | Software installation request
+#019 | P2 | 2026-12-01 10:30 | Indu    | Hardware   | Open     | Laptop battery issue
+#020 | P4 | 2026-12-01 10:35 | Jai     | Access     | Resolved | Account locked
+#021 | P1 | 2026-12-01 10:40 | Asha    | Hardware   | Open     | New monitor request
+#022 | P1 | 2026-12-01 10:45 | Bala    | Account    | Open     | Update billing address
+#023 | P3 | 2026-12-01 10:50 | Charan  | Email      | Resolved | Email delivery delayed
+#024 | P2 | 2026-12-01 10:55 | Divya   | Hardware   | Open     | Printer not responding
+#025 | P3 | 2026-12-01 11:00 | Esha    | Access     | Open     | Cannot reset password
+#026 | P5 | 2026-12-01 11:05 | Farhan  | Database   | Open     | Database report error
+#027 | P4 | 2026-12-01 11:10 | Gita    | Network    | Resolved | VPN connection failed
+#028 | P2 | 2026-12-01 11:15 | Hari    | Hardware   | Open     | Laptop battery issue
+#029 | P1 | 2026-12-01 11:20 | Indu    | Software   | Open     | Software installation request
+#030 | P4 | 2026-12-01 11:25 | Jai     | Access     | Open     | Account locked
+
+                                    DUPLICATE REMOVAL: EARLIEST TICKET KEPT                                     
+Tickets before: 30
+Tickets after: 26
+#001 | P3 | 2026-12-01 09:00 | Asha    | Access     | Open     | Cannot reset password
+#002 | P2 | 2026-12-01 09:05 | Bala    | Hardware   | Open     | Printer not responding
+#003 | P4 | 2026-12-01 09:10 | Charan  | Network    | Open     | VPN connection failed
+#004 | P1 | 2026-12-01 09:15 | Divya   | Account    | Resolved | Update billing address
+#005 | P3 | 2026-12-01 09:20 | Esha    | Email      | Open     | Email delivery delayed
+#006 | P2 | 2026-12-01 09:25 | Farhan  | Hardware   | Resolved | Laptop battery issue
+#007 | P3 | 2026-12-01 09:30 | Gita    | Access     | Open     | Cannot reset password
+#008 | P4 | 2026-12-01 09:35 | Hari    | Network    | Open     | VPN connection failed
+#009 | P1 | 2026-12-01 09:40 | Indu    | Software   | Open     | Software installation request
+#010 | P5 | 2026-12-01 09:45 | Jai     | Database   | Open     | Database report error
+#013 | P1 | 2026-12-01 10:00 | Charan  | Hardware   | Open     | New monitor request
+#014 | P3 | 2026-12-01 10:05 | Divya   | Email      | Open     | Email delivery delayed
+#015 | P4 | 2026-12-01 10:10 | Esha    | Access     | Open     | Account locked
+#016 | P4 | 2026-12-01 10:15 | Farhan  | Network    | Resolved | VPN connection failed
+#017 | P5 | 2026-12-01 10:20 | Gita    | Database   | Open     | Database report error
+#018 | P1 | 2026-12-01 10:25 | Hari    | Software   | Open     | Software installation request
+#019 | P2 | 2026-12-01 10:30 | Indu    | Hardware   | Open     | Laptop battery issue
+#020 | P4 | 2026-12-01 10:35 | Jai     | Access     | Resolved | Account locked
+#021 | P1 | 2026-12-01 10:40 | Asha    | Hardware   | Open     | New monitor request
+#022 | P1 | 2026-12-01 10:45 | Bala    | Account    | Open     | Update billing address
+#023 | P3 | 2026-12-01 10:50 | Charan  | Email      | Resolved | Email delivery delayed
+#024 | P2 | 2026-12-01 10:55 | Divya   | Hardware   | Open     | Printer not responding
+#025 | P3 | 2026-12-01 11:00 | Esha    | Access     | Open     | Cannot reset password
+#026 | P5 | 2026-12-01 11:05 | Farhan  | Database   | Open     | Database report error
+#027 | P4 | 2026-12-01 11:10 | Gita    | Network    | Resolved | VPN connection failed
+#028 | P2 | 2026-12-01 11:15 | Hari    | Hardware   | Open     | Laptop battery issue
+
+                            SORTED: PRIORITY DESCENDING, CREATED TIME, TICKET NUMBER                            
+#010 | P5 | 2026-12-01 09:45 | Jai     | Database   | Open     | Database report error
+#017 | P5 | 2026-12-01 10:20 | Gita    | Database   | Open     | Database report error
+#026 | P5 | 2026-12-01 11:05 | Farhan  | Database   | Open     | Database report error
+#003 | P4 | 2026-12-01 09:10 | Charan  | Network    | Open     | VPN connection failed
+#008 | P4 | 2026-12-01 09:35 | Hari    | Network    | Open     | VPN connection failed
+#015 | P4 | 2026-12-01 10:10 | Esha    | Access     | Open     | Account locked
+#016 | P4 | 2026-12-01 10:15 | Farhan  | Network    | Resolved | VPN connection failed
+#020 | P4 | 2026-12-01 10:35 | Jai     | Access     | Resolved | Account locked
+#027 | P4 | 2026-12-01 11:10 | Gita    | Network    | Resolved | VPN connection failed
+#001 | P3 | 2026-12-01 09:00 | Asha    | Access     | Open     | Cannot reset password
+#005 | P3 | 2026-12-01 09:20 | Esha    | Email      | Open     | Email delivery delayed
+#007 | P3 | 2026-12-01 09:30 | Gita    | Access     | Open     | Cannot reset password
+#014 | P3 | 2026-12-01 10:05 | Divya   | Email      | Open     | Email delivery delayed
+#023 | P3 | 2026-12-01 10:50 | Charan  | Email      | Resolved | Email delivery delayed
+#025 | P3 | 2026-12-01 11:00 | Esha    | Access     | Open     | Cannot reset password
+#002 | P2 | 2026-12-01 09:05 | Bala    | Hardware   | Open     | Printer not responding
+#006 | P2 | 2026-12-01 09:25 | Farhan  | Hardware   | Resolved | Laptop battery issue
+#019 | P2 | 2026-12-01 10:30 | Indu    | Hardware   | Open     | Laptop battery issue
+#024 | P2 | 2026-12-01 10:55 | Divya   | Hardware   | Open     | Printer not responding
+#028 | P2 | 2026-12-01 11:15 | Hari    | Hardware   | Open     | Laptop battery issue
+#004 | P1 | 2026-12-01 09:15 | Divya   | Account    | Resolved | Update billing address
+#009 | P1 | 2026-12-01 09:40 | Indu    | Software   | Open     | Software installation request
+#013 | P1 | 2026-12-01 10:00 | Charan  | Hardware   | Open     | New monitor request
+#018 | P1 | 2026-12-01 10:25 | Hari    | Software   | Open     | Software installation request
+#021 | P1 | 2026-12-01 10:40 | Asha    | Hardware   | Open     | New monitor request
+#022 | P1 | 2026-12-01 10:45 | Bala    | Account    | Open     | Update billing address
+
+                                       HEAP WORK QUEUE: NEXT TICKET FIRST                                       
+#010 | P5 | 2026-12-01 09:45 | Jai     | Database   | Open     | Database report error
+#017 | P5 | 2026-12-01 10:20 | Gita    | Database   | Open     | Database report error
+#026 | P5 | 2026-12-01 11:05 | Farhan  | Database   | Open     | Database report error
+#003 | P4 | 2026-12-01 09:10 | Charan  | Network    | Open     | VPN connection failed
+#008 | P4 | 2026-12-01 09:35 | Hari    | Network    | Open     | VPN connection failed
+#015 | P4 | 2026-12-01 10:10 | Esha    | Access     | Open     | Account locked
+#016 | P4 | 2026-12-01 10:15 | Farhan  | Network    | Resolved | VPN connection failed
+#020 | P4 | 2026-12-01 10:35 | Jai     | Access     | Resolved | Account locked
+#027 | P4 | 2026-12-01 11:10 | Gita    | Network    | Resolved | VPN connection failed
+#001 | P3 | 2026-12-01 09:00 | Asha    | Access     | Open     | Cannot reset password
+#005 | P3 | 2026-12-01 09:20 | Esha    | Email      | Open     | Email delivery delayed
+#007 | P3 | 2026-12-01 09:30 | Gita    | Access     | Open     | Cannot reset password
+#014 | P3 | 2026-12-01 10:05 | Divya   | Email      | Open     | Email delivery delayed
+#023 | P3 | 2026-12-01 10:50 | Charan  | Email      | Resolved | Email delivery delayed
+#025 | P3 | 2026-12-01 11:00 | Esha    | Access     | Open     | Cannot reset password
+#002 | P2 | 2026-12-01 09:05 | Bala    | Hardware   | Open     | Printer not responding
+#006 | P2 | 2026-12-01 09:25 | Farhan  | Hardware   | Resolved | Laptop battery issue
+#019 | P2 | 2026-12-01 10:30 | Indu    | Hardware   | Open     | Laptop battery issue
+#024 | P2 | 2026-12-01 10:55 | Divya   | Hardware   | Open     | Printer not responding
+#028 | P2 | 2026-12-01 11:15 | Hari    | Hardware   | Open     | Laptop battery issue
+#004 | P1 | 2026-12-01 09:15 | Divya   | Account    | Resolved | Update billing address
+#009 | P1 | 2026-12-01 09:40 | Indu    | Software   | Open     | Software installation request
+#013 | P1 | 2026-12-01 10:00 | Charan  | Hardware   | Open     | New monitor request
+#018 | P1 | 2026-12-01 10:25 | Hari    | Software   | Open     | Software installation request
+#021 | P1 | 2026-12-01 10:40 | Asha    | Hardware   | Open     | New monitor request
+#022 | P1 | 2026-12-01 10:45 | Bala    | Account    | Open     | Update billing address
+
+                                      REPORTS WITH COUNTER AND DEFAULTDICT                                      
+Category Access    : 5 ticket(s)
+Category Account   : 2 ticket(s)
+Category Database  : 3 ticket(s)
+Category Email     : 3 ticket(s)
+Category Hardware  : 7 ticket(s)
+Category Network   : 4 ticket(s)
+Category Software  : 2 ticket(s)
+User Asha   : 2 ticket(s)
+User Bala   : 2 ticket(s)
+User Charan : 3 ticket(s)
+User Divya  : 3 ticket(s)
+User Esha   : 3 ticket(s)
+User Farhan : 3 ticket(s)
+User Gita   : 3 ticket(s)
+User Hari   : 3 ticket(s)
+User Indu   : 2 ticket(s)
+User Jai    : 2 ticket(s)
+
+                                    CUSTOM ITERATOR: UNRESOLVED TICKETS ONLY                                    
+#001 | P3 | 2026-12-01 09:00 | Asha    | Access     | Open     | Cannot reset password
+#002 | P2 | 2026-12-01 09:05 | Bala    | Hardware   | Open     | Printer not responding
+#003 | P4 | 2026-12-01 09:10 | Charan  | Network    | Open     | VPN connection failed
+#005 | P3 | 2026-12-01 09:20 | Esha    | Email      | Open     | Email delivery delayed
+#007 | P3 | 2026-12-01 09:30 | Gita    | Access     | Open     | Cannot reset password
+#008 | P4 | 2026-12-01 09:35 | Hari    | Network    | Open     | VPN connection failed
+#009 | P1 | 2026-12-01 09:40 | Indu    | Software   | Open     | Software installation request
+#010 | P5 | 2026-12-01 09:45 | Jai     | Database   | Open     | Database report error
+#013 | P1 | 2026-12-01 10:00 | Charan  | Hardware   | Open     | New monitor request
+#014 | P3 | 2026-12-01 10:05 | Divya   | Email      | Open     | Email delivery delayed
+#015 | P4 | 2026-12-01 10:10 | Esha    | Access     | Open     | Account locked
+#017 | P5 | 2026-12-01 10:20 | Gita    | Database   | Open     | Database report error
+#018 | P1 | 2026-12-01 10:25 | Hari    | Software   | Open     | Software installation request
+#019 | P2 | 2026-12-01 10:30 | Indu    | Hardware   | Open     | Laptop battery issue
+#021 | P1 | 2026-12-01 10:40 | Asha    | Hardware   | Open     | New monitor request
+#022 | P1 | 2026-12-01 10:45 | Bala    | Account    | Open     | Update billing address
+#024 | P2 | 2026-12-01 10:55 | Divya   | Hardware   | Open     | Printer not responding
+#025 | P3 | 2026-12-01 11:00 | Esha    | Access     | Open     | Cannot reset password
+#026 | P5 | 2026-12-01 11:05 | Farhan  | Database   | Open     | Database report error
+#028 | P2 | 2026-12-01 11:15 | Hari    | Hardware   | Open     | Laptop battery issue
