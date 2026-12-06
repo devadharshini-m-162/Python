@@ -1,0 +1,27 @@
+                       ORDER VALIDATION TEST CASES                        
+Order            Amount Valid    Issue Check  Result                        
+--------------------------------------------------------------------------
+ORD-101    ₹  1,250.00 True     False        Order ORD-101 passed validation
+ORD-102    ₹      0.00 False    False        Order ORD-102 failed validation
+ORD-103    ₹    875.00 False    False        Order ORD-103 failed validation
+ORD-104    ₹  2,000.00 False    True         Order ORD-104 failed validation
+ORD-105    ₹  1,500.00 False    False        Order ORD-105 failed validation
+ORD-106    ₹    900.00 False    True         Order ORD-106 failed validation
+ORD-107    ₹  3,200.00 True     False        Order ORD-107 passed validation
+ORD-108    ₹    640.00 True     False        Order ORD-108 passed validation
+ORD-109    ₹    -50.00 False    False        Order ORD-109 failed validation
+ORD-110    ₹  1,800.00 True     False        Order ORD-110 passed validation
+
+                              MAP AND REDUCE                              
+Valid orders: 4
+Total payable: ₹6,890.00
+Highest order value: ₹3,200.00
+
+                    PARTIAL TAX CALCULATORS ON ₹1,000                     
+Tamil Nadu tax: ₹180.00
+Karnataka tax: ₹120.00
+Kerala tax: ₹50.00
+
+                              NONE HANDLING                               
+Found with walrus operator: ORD-107 for ₹3,200.00
+Guard clause result: ORD-999 was not found

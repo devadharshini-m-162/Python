@@ -1,0 +1,24 @@
+                         FEE AND DISCOUNT ENGINE                          
+Student            Base Fee      Final Fee Applied in Order
+--------------------------------------------------------------------------
+Anita        ₹   50,000.00 ₹   34,200.00 Early bird: -₹5,000.00; Sibling: -₹2,250.00; Scholarship: -₹8,550.00
+Bala         ₹   50,000.00 ₹   50,000.00 Early bird: not applied; Sibling: not applied; Scholarship: not applied
+Charan       ₹   50,000.00 ₹   40,500.00 Early bird: -₹5,000.00; Sibling: not applied; Scholarship: -₹4,500.00
+Divya        ₹   50,000.00 ₹   35,625.00 Early bird: not applied; Sibling: -₹2,500.00; Scholarship: -₹11,875.00
+
+                   PROCEDURAL AND REFACTORED COMPARISON                   
+Anita        Original: ₹ 34,200.00 Refactored: ₹ 34,200.00
+Bala         Original: ₹ 50,000.00 Refactored: ₹ 50,000.00
+Charan       Original: ₹ 40,500.00 Refactored: ₹ 40,500.00
+Divya        Original: ₹ 35,625.00 Refactored: ₹ 35,625.00
+Scholarship students with loop: ['Anita', 'Charan', 'Divya']
+Scholarship students with comprehension: ['Anita', 'Charan', 'Divya']
+
+                BOUND METHODS, CONSTRUCTORS, AND DISPATCH                 
+Sorted with bound method: Anita, Bala, Charan, Divya
+Constructors passed to map: Mathematics, Science, English
+Dispatch result for Anita: ₹34,200.00
+
+                           CLOSURE LATE BINDING                           
+Late-binding values: [2, 2, 2]
+Fixed values: [0, 1, 2]
