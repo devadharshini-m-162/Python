@@ -1,0 +1,26 @@
+2026-12-06 09:05:10|auth|INFO|120|Login accepted
+2026-12-06 09:10:22|orders|ERROR|540|Payment gateway timeout
+2026-12-06 09:15:30|catalog|INFO|85|Product list loaded
+2026-12-06 09:20:15|orders|ERROR|670|Inventory lock timeout
+bad log entry
+2026-12-06 10:01:10|auth|ERROR|420|Token validation failed
+2026-12-06 10:12:42|catalog|ERROR|310|Search index unavailable
+2026-12-06 10:30:05|orders|INFO|210|Order created
+2026-12-06 10:45:22|auth|ERROR|460|Session expired
+2026-12-06 11:05:19|catalog|INFO|95|Category loaded
+2026-12-06 11:16:44|orders|ERROR|720|Database connection failed
+2026-12-06 11:28:11|auth|INFO|140|Password changed
+2026-12-06 11:35:45|catalog|ERROR|365|Cache miss failure
+2026-12-06 12:01:30|orders|ERROR|810|Shipping service unavailable
+2026-12-06 12:15:22|auth|INFO|130|Logout completed
+2026-12-06 12:20:10|catalog|INFO|100|Product updated
+2026-12-06 12:45:00|orders|ERROR|610|Coupon service failed
+2026-12-06 13:00:00|auth|ERROR|400|Unexpected token
+2026-12-06 13:12:55|catalog|INFO|110|Report generated
+2026-12-06 13:20:33|orders|INFO|205|Order confirmed
+2026-12-06 13:40:00|auth|ERROR|455|Login throttle exceeded
+2026-12-06 14:10:00|catalog|ERROR|345|Image service timeout
+2026-12-06 14:15:40|orders|INFO|220|Order packed
+2026-12-06 14:50:30|auth|INFO|125|MFA verified
+2026-12-06 15:05:20|orders|ERROR|760|Address validation failed
+invalid|record

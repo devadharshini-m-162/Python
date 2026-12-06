@@ -1,0 +1,8 @@
+Payments accepted: 195
+Payments rejected: 5
+InvalidAmountError: 2
+KeyError: 2
+ValueError: 1
+card: ₹55,797.50
+netbanking: ₹56,502.50
+upi: ₹55,700.00

@@ -1,0 +1,11 @@
+PAYMENT FILE INGESTION REPORT
+Rows accepted: 195
+Rows rejected: 5
+Failures by error type:
+InvalidAmountError: 2
+KeyError: 2
+ValueError: 1
+Total amount by payment mode:
+card: ₹55,797.50
+netbanking: ₹56,502.50
+upi: ₹55,700.00

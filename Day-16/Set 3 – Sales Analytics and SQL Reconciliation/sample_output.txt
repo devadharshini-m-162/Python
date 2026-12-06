@@ -1,0 +1,30 @@
+                           SALES ANALYTICS                            
+Valid sales: 9
+Data quality error handled: Order ORD-10 has a missing price
+
+                         REVENUE PER CATEGORY                         
+Electronics    ₹  3,250.00
+Home           ₹  1,900.00
+Stationery     ₹    400.00
+
+                           TOP 3 CUSTOMERS                            
+Alice          ₹  2,600.00
+Charan         ₹  1,450.00
+Divya          ₹    700.00
+
+                     HIGH AND LOW VALUE PARTITION                     
+High-value orders: ORD-01, ORD-04, ORD-07
+Low-value orders: ORD-02, ORD-03, ORD-05, ORD-06, ORD-08, ORD-09
+
+                           MONTH-WISE SALES                           
+2026-01: ₹1,600.00
+2026-02: ₹1,250.00
+2026-03: ₹1,950.00
+2026-04: ₹750.00
+Repeat customers: {'Alice': 3, 'Bala': 2, 'Charan': 2}
+Average basket: ₹616.67
+
+                     REGION TO CITY ORDER COUNTS                      
+North: {'Chennai': 3, 'Delhi': 1}
+South: {'Coimbatore': 2, 'Madurai': 1}
+West: {'Mumbai': 1, 'Pune': 1}

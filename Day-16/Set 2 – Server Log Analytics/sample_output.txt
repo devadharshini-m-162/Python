@@ -1,0 +1,42 @@
+                          SERVER LOG ANALYTICS                          
+Records parsed: 24
+Malformed lines skipped: 2
+Line 5: expected five pipe-separated fields
+Line 26: expected five pipe-separated fields
+
+                          ERROR COUNTS BY HOUR                          
+2026-12-06 09:00: 2 error(s)
+2026-12-06 10:00: 3 error(s)
+2026-12-06 11:00: 2 error(s)
+2026-12-06 12:00: 2 error(s)
+2026-12-06 13:00: 2 error(s)
+2026-12-06 14:00: 1 error(s)
+2026-12-06 15:00: 1 error(s)
+
+                 FIRST 10 ERRORS WITH CHAIN AND ISLICE                  
+09:10:22 orders      540 ms Payment gateway timeout
+09:20:15 orders      670 ms Inventory lock timeout
+10:01:10 auth        420 ms Token validation failed
+10:12:42 catalog     310 ms Search index unavailable
+10:45:22 auth        460 ms Session expired
+11:16:44 orders      720 ms Database connection failed
+11:35:45 catalog     365 ms Cache miss failure
+12:01:30 orders      810 ms Shipping service unavailable
+12:45:00 orders      610 ms Coupon service failed
+13:00:00 auth        400 ms Unexpected token
+
+                           ERRORS BY SERVICE                            
+auth: 4 error(s)
+catalog: 3 error(s)
+orders: 6 error(s)
+
+                    AVERAGE RESPONSE TIME BY SERVICE                    
+auth: 281.25 ms
+catalog: 201.43 ms
+orders: 527.22 ms
+Maximum response with reduce: 810 ms
+Maximum response with max(): 810 ms
+
+                        100,000-LINE COMPARISON                         
+Comprehension error count: 54167
+Explicit loop error count: 54167
