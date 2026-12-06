@@ -1,0 +1,4 @@
+Transfer 101->102 committed
+Transfer 103->104 rolled back: ValueError
+Source-account debit, destination-account credit, and transaction commit are one unit of work.
+If either update fails, the context manager rolls the connection back.

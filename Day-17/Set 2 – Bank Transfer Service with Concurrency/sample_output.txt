@@ -1,0 +1,6 @@
+Unsafe final balance: ₹863
+Locked final balance: ₹0
+ThreadPool CPU experiment: 0.0118 seconds
+ProcessPool CPU experiment: unavailable in this sandbox (PermissionError)
+Queue worker results: ['queued transfer 101->202', 'queued transfer 101->202', 'queued transfer 101->202', 'queued transfer 101->202', 'queued transfer 101->202']
+Rollback evidence: TransferService rolls back on failed debit, credit, or stored-procedure error.

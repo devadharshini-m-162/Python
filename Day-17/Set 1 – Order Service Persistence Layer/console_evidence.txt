@@ -1,0 +1,8 @@
+Unsafe formatted query: SELECT OrderID, Status FROM dbo.Orders WHERE CustomerID = 1 OR 1=1 --
+Safe parameterised query: SELECT OrderID, Status FROM dbo.Orders WHERE CustomerID = ? with parameter '1 OR 1=1 --'
+Rollback behaviour: insufficient stock causes usp_PlaceOrder to raise; the context manager rolls back.
+View fetch behaviour: fetchone holds one row, fetchmany(5) holds a small batch, fetchall loads all remaining rows.
+Concurrency rule: every worker creates its own OrderDAO and therefore its own pyodbc connection.
+Order task 1: placed order 501
+Order task 2: rolled back because Error
+Order task 3: placed order 502

@@ -1,0 +1,24 @@
+Unsafe query example: SELECT * FROM Orders WHERE OrderID = 1 OR 1=1
+Parameterized query: ('SELECT * FROM Orders WHERE OrderID = ?', (1,))
+Rollback evidence: insufficient stock causes connection.rollback() before the exception is re-raised.
+order-14 used its own DAO connection
+order-12 used its own DAO connection
+order-4 used its own DAO connection
+order-9 used its own DAO connection
+order-6 used its own DAO connection
+order-5 used its own DAO connection
+order-3 used its own DAO connection
+order-8 used its own DAO connection
+order-11 used its own DAO connection
+order-7 used its own DAO connection
+order-1 used its own DAO connection
+order-10 used its own DAO connection
+order-2 used its own DAO connection
+order-13 used its own DAO connection
+order-15 used its own DAO connection
+order-20 used its own DAO connection
+order-16 used its own DAO connection
+order-18 used its own DAO connection
+order-19 used its own DAO connection
+order-17 used its own DAO connection
+Database not configured: Install pyodbc and configure SQL Server before connecting.

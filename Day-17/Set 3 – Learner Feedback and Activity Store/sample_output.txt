@@ -1,0 +1,6 @@
+Learners loaded: 50
+First feedback: [{'learner_id': 'L001', 'rating': 5, 'comment': 'Useful course'}]
+Concurrent load time: 0.0023 seconds
+SQL responsibility: learner progress and enrolment rows in relational tables/views.
+MongoDB responsibility: flexible feedback documents and activity logs.
+Connection safety: credentials are never printed; timeouts should raise StoreConnectionError and be retried by the caller.
