@@ -11,6 +11,7 @@ Hands-on Python assignments completed during training. Each day is organised int
 - Collections, priority queues, generic repositories, iterators, and generators
 - Exception handling, functional programming, date-time, and time-zone processing
 - Threads, concurrency, SQL Server connectivity, and MongoDB persistence patterns
+- Testing with pytest, fixtures, parametrisation, mocking, coverage, and defect regression
 
 ## Repository Structure
 
@@ -44,6 +45,10 @@ Python/
     ├── Set 1 – Order Service Persistence Layer/
     ├── Set 2 – Bank Transfer Service with Concurrency/
     └── Set 3 – Learner Feedback and Activity Store/
+└── Day-18/
+    ├── Set 1 – Loan Rules Test Suite/
+    ├── Set 2 – Booking Service with Mocked DAO/
+    └── Set 3 – Defect Reproduction and Fix/
 ```
 
 ## Assignment Overview
@@ -90,6 +95,12 @@ Python/
 - Concurrent bank transfers with locks, queues, transactions, and executor timing comparisons
 - Learner progress in SQL Server with feedback/activity data in MongoDB using `pymongo`
 
+### Day 18 — Testing and Mocking
+
+- Loan-rule regression tests with pytest fixtures, parametrisation, markers, exceptions, and coverage guidance
+- Booking-service unit tests using `Mock`, `MagicMock`, `side_effect`, interaction assertions, and patched time
+- Discount-defect reproduction and fix with boundary tests, an autouse fixture, and a testing-strategy note
+
 ## Run an Assignment
 
 Requirements: Python 3.10 or later. Days 11–16 use the standard library. Day 17 database examples additionally require `pyodbc`, `pymongo`, and configured SQL Server/MongoDB services.
@@ -102,6 +113,8 @@ python3 main.py
 ```
 
 Each set contains a `main.py` entry point. Most sets also include `sample_output.txt` and one or more Markdown notes explaining the concept used.
+
+Day 18 test suites run with `pytest`; install `pytest` and `pytest-cov` in the virtual environment before running them.
 
 ## Notes
 
