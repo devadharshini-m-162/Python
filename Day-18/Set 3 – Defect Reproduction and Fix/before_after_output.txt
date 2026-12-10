@@ -1,0 +1,6 @@
+Before fix:
+FAILED test_coupon_and_loyalty_are_not_applied_twice
+Reason: expected ₹150.00 discount, defect returned a double-applied value.
+
+After fix:
+4 passed

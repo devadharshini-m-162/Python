@@ -1,0 +1,5 @@
+Run with:
+
+pytest -q --cov=booking_service --cov-report=term-missing
+
+The tests cover success, seat availability, payment failure, database failure, interactions, and patched time.

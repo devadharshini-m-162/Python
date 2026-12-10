@@ -1,0 +1,5 @@
+Run with:
+
+pytest -q --cov=loan_rules_testable --cov-report=term-missing
+
+The suite targets more than 90 percent coverage of the business module.
